@@ -30,7 +30,7 @@ db.sqlite3-journal
 /static
 
 # Environment variables
-
+.env
 .venv
 env/
 venv/
